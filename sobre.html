@@ -8,6 +8,13 @@
   <meta name="theme-color" content="#8b008b">
   <meta property="og:title" content="Sobre nós | Cumbuca Dev">
   <meta property="og:description" content="A história, a missão, os valores e o time da Cumbuca Dev.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,31 +35,36 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html">Para empresas</a>
       <a href="apoie.html">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
 <main id="conteudo">
 <section class="abertura interna lilas">
   <div>
-    <h1>Sobre nós</h1>
-    <p class="lide">Nossa missão é promover a diversidade e a igualdade na área de TI, empoderando grupos minoritários através da educação.</p>
+    <h1>Duas primas, uma cumbuca</h1>
+    <p class="lide">Camila mentorava Maria Antônia e as duas viram de perto como é difícil conseguir a primeira oportunidade em TI. A Cumbuca Dev nasceu para mudar isso com educação e código aberto.</p>
     
     <div class="acoes">
       <a class="btn" href="#time">Conheça o time</a>
-      <a class="btn vazado" href="index.html#contato">Junte-se a nós</a>
+      <a class="btn vazado" href="index.html#contato">Participe da comunidade</a>
     </div>
   </div>
-  <img src="assets/img/comunidade.png" width="1382" height="1382" alt="Quatro pessoas dentro de uma cumbuca vista de cima, cada uma com um nível diferente de experiência.">
+  <ul class="cumbuca" aria-label="Pessoas do time, da iniciante à mentora">
+    <li><img src="assets/img/camila.jpg" width="400" height="400" alt="Camila Maia"><span>Cofundadora</span></li>
+    <li><img src="assets/img/maria.jpg" width="400" height="400" alt="Maria Antônia Maia"><span>Aprendiz</span></li>
+    <li><img src="assets/img/dina.jpg" width="360" height="360" alt="Dina Nogueira"><span>Líder</span></li>
+    <li><img src="assets/img/maite.jpg" width="400" height="711" alt="Maitê Capistrano Refosco"><span>Iniciante</span></li>
+    <li><img src="assets/img/melissa.jpg" width="400" height="711" alt="Melissa Weber Mendonça"><span>Mentora</span></li>
+  </ul>
 </section>
 
 <section class="sangra">
   <div class="pilha">
-    <h2>Nossa história</h2>
-    <p>A Cumbuca Dev nasceu da colaboração entre duas primas, Camila e Maria Antônia Maia, que uniram suas trajetórias para criar impacto na Tecnologia da Informação.</p>
+    <h2>Quem começou</h2>
     <p><strong>Camila Maia</strong> é engenheira de software com 15 anos de experiência em developer experience, criação de ferramentas e automação de workflows. É uma das 26 desenvolvedoras reconhecidas pelo GitHub como Mantenedora de Código Aberto no Brasil e foi a primeira pessoa aceita no GitHub Sponsors no país.</p>
-    <p><strong>Maria Antônia Maia</strong> é aprendiz na área de TI. Sua experiência como iniciante permite compreender de perto as maiores dificuldades de quem está começando, e esse olhar é fundamental para apoiar outras pessoas nos primeiros passos.</p>
+    <p><strong>Maria Antônia Maia</strong> é aprendiz na área de TI. Ela conhece de perto as dificuldades de quem está começando e usa esse olhar para apoiar outras pessoas nos primeiros passos.</p>
   </div>
   <img src="assets/img/primas.jpg" width="550" height="363" alt="Foto de infância: as duas primas, ainda crianças, embaixo de uma árvore no quintal." loading="lazy">
 </section>
@@ -74,7 +86,7 @@
     </div>
     <div>
       <dt>Hoje</dt>
-      <dd>Com voluntários dedicados e a parceria com a <a href="https://linuxtips.io/">LINUXtips</a>, seguimos avançando. Esta é apenas a primeira etapa da jornada.</dd>
+      <dd>Pessoas voluntárias tocam os três núcleos, e o curso <a href="https://linuxtips.io/treinamento/github-essentials/">GitHub Essentials</a>, com Camila e Maria Antônia, está no ar na LINUXtips.</dd>
     </div>
   </dl>
 </section>
@@ -90,8 +102,9 @@
 </section>
 
 <section class="secao roxo">
-  <h2>Nossa visão</h2>
-  <p class="lide">Um mundo onde a representatividade e a equidade sejam a norma na Tecnologia da Informação. Imaginamos um cenário em que grupos minoritários não apenas ingressem no mercado, mas também se tornem líderes e referências no setor, em um ambiente onde a diversidade é celebrada e a colaboração é o padrão.</p>
+  <h2>Missão e visão</h2>
+  <p class="lide">Nossa missão é promover a diversidade e a igualdade na área de TI, empoderando grupos minoritários através da educação.</p>
+  <p>Nossa visão é um mundo onde a representatividade e a equidade sejam a norma na Tecnologia da Informação. Imaginamos um cenário em que grupos minoritários não apenas ingressem no mercado, mas também se tornem líderes e referências no setor, em um ambiente onde a diversidade é celebrada e a colaboração é o padrão.</p>
 </section>
 
 <section class="secao">
@@ -162,55 +175,55 @@
   <h2>Conheça o nosso time</h2>
   <p>O Núcleo Fundação é formado por pessoas de grupos sub-representados, voluntárias ou não, que garantem o funcionamento, a continuidade e a coerência de tudo o que fazemos. É onde nascem as ideias, decisões e iniciativas da Cumbuca.</p>
   <ul class="time">
-    <li>
+    <li id="bruna">
       <img src="assets/img/bruna.jpg" width="400" height="400" alt="Foto de Bruna Ferreira" loading="lazy">
       <h3>Bruna Ferreira</h3>
       <p>Criadora de Conteúdo<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/bugelseif">GitHub</a> <a href="https://www.linkedin.com/in/bugelseif/">LinkedIn</a> <a href="https://bugelseif.github.io/website/">Site</a></p>
     </li>
-    <li>
+    <li id="camila">
       <img src="assets/img/camila.jpg" width="400" height="400" alt="Foto de Camila Maia" loading="lazy">
       <h3>Camila Maia</h3>
       <p>Cofundadora, Consultora Educacional e Técnica<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/camilamaia">GitHub</a> <a href="https://www.linkedin.com/in/cmaiacd/">LinkedIn</a> <a href="https://camilamaia.com/">Site</a></p>
     </li>
-    <li>
+    <li id="dina">
       <img src="assets/img/dina.jpg" width="360" height="360" alt="Foto de Dina Nogueira" loading="lazy">
       <h3>Dina Nogueira</h3>
       <p>Líder da Comunidade de Código Aberto<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/dinalivia">GitHub</a> <a href="https://www.linkedin.com/in/dinalivia/">LinkedIn</a> <a href="https://github.com/brazilian-utils/brutils-python">brutils-python</a></p>
     </li>
-    <li>
+    <li id="lais">
       <img src="assets/img/lais.jpg" width="400" height="400" alt="Foto de Laís Domiciano" loading="lazy">
       <h3>Laís Domiciano</h3>
       <p>Aprendiz e Contribuidora<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/laistdomiciano">GitHub</a> <a href="https://www.linkedin.com/in/lais-trevizan-domiciano/">LinkedIn</a> <a href="https://laistdomiciano.github.io/portfolio/">Site</a></p>
     </li>
-    <li>
+    <li id="maite">
       <img src="assets/img/maite.jpg" width="400" height="711" alt="Foto de Maitê Capistrano Refosco" loading="lazy">
       <h3>Maitê Capistrano Refosco</h3>
       <p>Pessoa Iniciante Contribuidora<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/maitecr">GitHub</a> <a href="https://www.linkedin.com/in/maicapref/">LinkedIn</a> <a href="https://github.com/DesignLiquido/liquido">Liquido</a></p>
     </li>
-    <li>
+    <li id="maria">
       <img src="assets/img/maria.jpg" width="400" height="400" alt="Foto de Maria Antônia Maia" loading="lazy">
       <h3>Maria Antônia Maia</h3>
       <p>Cofundadora e Aprendiz<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/antoniamaia">GitHub</a> <a href="https://www.linkedin.com/in/antoniamaia/">LinkedIn</a></p>
     </li>
-    <li>
+    <li id="marina">
       <img src="assets/img/marina.jpg" width="400" height="533" alt="Foto de Marina Caponera" loading="lazy">
       <h3>Marina Caponera</h3>
       <p>Coordenação de Design e Conteúdo Visual<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/mcaponera">GitHub</a> <a href="https://www.linkedin.com/in/marina-caponera/">LinkedIn</a></p>
     </li>
-    <li>
+    <li id="melissa">
       <img src="assets/img/melissa.jpg" width="400" height="711" alt="Foto de Melissa Weber Mendonça" loading="lazy">
       <h3>Melissa Weber Mendonça</h3>
       <p>Mentora e Consultora de Projetos<br>Ela/Dela</p>
       <p class="links"><a href="https://github.com/melissawm">GitHub</a> <a href="https://www.linkedin.com/in/axequalsb/">LinkedIn</a> <a href="https://melissawm.github.io/">Site</a></p>
     </li>
-    <li>
+    <li id="rafaela">
       <img src="assets/img/rafaela.jpg" width="400" height="400" alt="Foto de Rafaela Galembeck" loading="lazy">
       <h3>Rafaela Galembeck</h3>
       <p>Gestora de Conexões e Oportunidades<br>Ela/Dela</p>
@@ -221,10 +234,10 @@
 
 <section class="secao roxo">
   <h2>Faça parte da nossa história</h2>
-  <p class="lide">Você se identifica com nossa missão? Contribua financeiramente, compartilhe nosso trabalho ou se envolva nos projetos. Seu apoio nos ajuda a alcançar mais pessoas.</p>
+  <p class="lide">Você pode entrar na conversa, contribuir com um projeto ou ajudar a pagar as contas.</p>
   <div class="acoes">
-      <a class="btn" href="index.html#contato">Junte-se a nós</a>
-      <a class="btn vazado" href="apoie.html">Apoie nosso trabalho</a>
+      <a class="btn" href="index.html#contato">Participe da comunidade</a>
+      <a class="btn vazado" href="apoie.html">Apoie com uma doação</a>
     </div>
 </section>
 </main>
@@ -233,7 +246,7 @@
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -244,16 +257,16 @@
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -268,5 +281,6 @@
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>

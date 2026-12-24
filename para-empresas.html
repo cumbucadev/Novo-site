@@ -8,6 +8,13 @@
   <meta name="theme-color" content="#8b008b">
   <meta property="og:title" content="Para empresas | Cumbuca Dev">
   <meta property="og:description" content="Palestras, programas de carreira e conexão com talentos diversos para a sua empresa.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,19 +35,19 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html" aria-current="page">Para empresas</a>
       <a href="apoie.html">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
 <main id="conteudo">
 <section class="abertura interna lilas">
   <div>
-    <h1>Para a sua empresa</h1>
-    <p class="lide">Conectamos grupos minoritários a oportunidades, fortalecemos competências e promovemos uma cultura empresarial mais diversa e inclusiva.</p>
+    <h1>Mais diversidade no seu time</h1>
+    <p class="lide">Preparamos pessoas para as suas vagas, apoiamos a carreira de quem já está na empresa e levamos palestras para as equipes.</p>
     
     <div class="acoes">
-      <a class="btn" href="#contato">Entrar em contato</a>
+      <a class="btn" href="#contato">Fale sobre a sua empresa</a>
     </div>
   </div>
   <img src="assets/img/conecta.png" width="480" height="480" alt="Peças de quebra-cabeça se encaixando.">
@@ -49,7 +56,7 @@
 <section class="secao dupla" id="cumbuca-conecta">
   <div class="pilha">
     <h2>Cumbuca Conecta</h2>
-    <p class="lide">Para empresas que buscam atrair talentos diversos. Você envia uma vaga, e nós preparamos pessoas da comunidade para ela.</p>
+    <p class="lide">Você envia uma vaga e nós preparamos pessoas da comunidade para ela.</p>
   </div>
   <ol class="marcas">
     <li><strong>Divulgação:</strong> anunciamos a oportunidade na nossa comunidade.</li>
@@ -60,7 +67,7 @@
 
 <section class="secao lilas" id="diversidade-no-topo">
   <h2>Programa Diversidade no Topo</h2>
-  <p class="lide">Capacitamos pessoas colaboradoras de grupos minoritários para acelerar promoções e avançar na carreira, ampliando a diversidade em cargos de liderança e funções técnicas de alto nível.</p>
+  <p class="lide">Um programa de carreira para pessoas de grupos sub-representados que já trabalham na sua empresa, com foco em promoção, liderança e funções técnicas de alto nível.</p>
   <dl class="linhas">
     <div>
       <dt>Capacitação profissional</dt>
@@ -84,7 +91,7 @@
 <section class="sangra roxo" id="fala-cumbuca">
   <div class="pilha">
     <h2>Fala, Cumbuca!</h2>
-    <p class="lide">Palestras especializadas para capacitar e inspirar suas equipes, adaptadas aos interesses do time e com espaço para perguntas e discussões.</p>
+    <p class="lide">Palestras adaptadas aos interesses do time, com espaço para perguntas e discussão.</p>
     <ul class="marcas">
       <li><strong>Tecnologia:</strong> developer experience, devtools e Python, com experiências práticas.</li>
       <li><strong>Carreira:</strong> crescimento profissional e gestão de carreira.</li>
@@ -96,8 +103,8 @@
 <section class="secao dupla" id="contato">
   <div>
     <h2>Fale com a gente</h2>
-    <p class="lide" style="margin-top:28px">Conte o que sua empresa precisa. O e-mail abre com o assunto preenchido.</p>
-    <p style="margin-top:20px">Ou escreva direto para <a href="mailto:cumbucadev@gmail.com">cumbucadev@gmail.com</a>.</p>
+    <p class="lide" style="margin-top:28px">Escolha o assunto e conte o que sua empresa precisa.</p>
+    <p class="email">Se o e-mail não abrir, escreva para <a href="mailto:cumbucadev@gmail.com" id="email">cumbucadev@gmail.com</a>. <button class="copia" type="button" data-copiar="email" hidden>Copiar endereço</button> <span role="status"></span></p>
   </div>
     <ul class="motivos">
       <li><a href="mailto:cumbucadev@gmail.com?subject=Empresa%3A%20Cumbuca%20Conecta">Cumbuca Conecta <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
@@ -113,7 +120,7 @@
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -124,16 +131,16 @@
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -148,5 +155,6 @@
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>

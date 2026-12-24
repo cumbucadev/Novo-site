@@ -3,11 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Cumbuca Dev: diversidade em tecnologia com educação e código aberto</title>
-  <meta name="description" content="A Cumbuca Dev promove a diversidade em tecnologia por meio da educação, da comunidade e do código aberto.">
+  <title>Cumbuca Dev: entre na tecnologia pelo open source</title>
+  <meta name="description" content="Curso, livro e projetos open source gratuitos e em português, com foco em pessoas de grupos sub-representados na tecnologia.">
   <meta name="theme-color" content="#8b008b">
-  <meta property="og:title" content="Cumbuca Dev: diversidade em tecnologia com educação e código aberto">
-  <meta property="og:description" content="A Cumbuca Dev promove a diversidade em tecnologia por meio da educação, da comunidade e do código aberto.">
+  <meta property="og:title" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta property="og:description" content="Curso, livro e projetos open source gratuitos e em português, com foco em pessoas de grupos sub-representados na tecnologia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,29 +35,32 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html">Para empresas</a>
       <a href="apoie.html">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
 <main id="conteudo">
 <section class="abertura home roxo">
   <div>
-    <h1>Conhecimento aberto.<br>Impacto coletivo.</h1>
-    <p class="lide">Promovemos a diversidade em tecnologia com educação e código aberto. Capacitamos e apoiamos pessoas de grupos minoritários para que entrem, cresçam e liderem no setor.</p>
+    <h1>Entre na tecnologia pelo open source.</h1>
+    <p class="lide">Aqui você encontra curso, livro e projetos reais para praticar, de graça e em português. Nosso foco são pessoas de grupos sub-representados, que historicamente encontram mais barreiras para entrar na área.</p>
     <div class="acoes">
-      <a class="btn" href="#contato">Faça parte</a>
-      <a class="btn vazado" href="apoie.html">Apoie essa ideia</a>
+      <a class="btn" href="#comece">Comece de graça</a>
+      <a class="btn vazado" href="#contato">Participe da comunidade</a>
     </div>
   </div>
-  <img src="assets/img/comunidade.png" width="1382" height="1382" alt="Quatro pessoas dentro de uma cumbuca vista de cima, cada uma com um nível diferente de experiência, de uma a cinco estrelas.">
+  <ul class="cumbuca" aria-label="Pessoas do time, da iniciante à mentora">
+    <li><img src="assets/img/camila.jpg" width="400" height="400" alt="Camila Maia"><span>Cofundadora</span></li>
+    <li><img src="assets/img/maria.jpg" width="400" height="400" alt="Maria Antônia Maia"><span>Aprendiz</span></li>
+    <li><img src="assets/img/dina.jpg" width="360" height="360" alt="Dina Nogueira"><span>Líder</span></li>
+    <li><img src="assets/img/maite.jpg" width="400" height="711" alt="Maitê Capistrano Refosco"><span>Iniciante</span></li>
+    <li><img src="assets/img/melissa.jpg" width="400" height="711" alt="Melissa Weber Mendonça"><span>Mentora</span></li>
+  </ul>
 </section>
-<ul class="faixa" aria-label="Temas">
-  <li>Open Source</li><li>Comunidade</li><li>Inclusão</li><li>Mentorias</li><li>Git e GitHub</li><li>Python</li><li>Aprender fazendo</li>
-</ul>
 
 <section class="secao" id="barreiras">
-  <h2>Quebrando barreiras com código aberto</h2>
+  <h2>O ciclo que a gente quer quebrar</h2>
   <div class="ciclo">
     <p>Não consigo trabalho</p>
     <div class="porque">
@@ -60,96 +70,117 @@
     </div>
     <p>Não tenho experiência</p>
   </div>
-  <p class="lide">Queremos romper esse ciclo. Projetos de código aberto dão uma visão clara e prática de como é o trabalho na área, na primeira oportunidade, na ascensão ou na transição de carreira.</p>
-  <div class="tigela">
-    <ul aria-label="O que vai na cumbuca">
-      <li>Comunidade</li><li>Mentorias</li><li>Colaboração</li><li>Experiência real</li><li>Open source</li><li>Treinamentos</li><li>Cursos</li>
-    </ul>
-    <div><p>Um ambiente acolhedor, de quem está começando a quem já tem estrada, onde a troca fortalece a jornada de cada pessoa.</p></div>
-  </div>
-</section>
-
-<section aria-labelledby="nucleos">
-  <div class="secao titulo"><h2 id="nucleos">Três núcleos, uma cumbuca</h2></div>
-<article class="nucleo lilas">
-  <img src="assets/img/inclusao.png" width="640" height="640" alt="" loading="lazy">
-  <div>
-    <h3>Inclusão</h3>
-    <p>Abrimos portas e criamos oportunidades para grupos sub-representados na tecnologia, com programas, mentorias e parcerias que transformam potencial em realidade.</p>
-    <a class="btn" href="inclusao.html">Conheça o Núcleo Inclusão</a>
-  </div>
-  <ul class="marcas">
-    <li>Acesso gratuito a cursos pagos</li>
-    <li>Mentorias técnicas</li>
-    <li>Mentorias de carreira</li>
-  </ul>
-</article>
-<article class="nucleo roxo">
-  <img src="assets/img/educacao.png" width="640" height="640" alt="" loading="lazy">
-  <div>
-    <h3>Educação</h3>
-    <p>Conteúdos para aprender, ensinar e compartilhar conhecimento. Cada iniciativa amplia oportunidades e inspira pessoas a colaborar.</p>
-    <a class="btn" href="educacao.html">Conheça o Núcleo Educação</a>
-  </div>
-  <ul class="marcas">
-    <li>Livro gratuito <strong>Git e GitHub para Humanos</strong></li>
-    <li>Repositórios para praticar: <strong>GitCaos</strong> e <strong>PRimeiro Fork</strong></li>
-    <li>Cursos com a LINUXtips (em breve)</li>
-    <li>Canal no YouTube e blog colaborativo</li>
-  </ul>
-</article>
-<article class="nucleo ">
-  <img src="assets/img/open-source.png" width="640" height="640" alt="" loading="lazy">
-  <div>
-    <h3>Open Source</h3>
-    <p>Tornamos o open source mais acessível, diverso e colaborativo, e conectamos a comunidade brasileira a boas práticas globais.</p>
-    <a class="btn" href="open-source.html">Conheça o Núcleo Open Source</a>
-  </div>
-  <ul class="marcas">
-    <li><strong>Cumbuca Dev</strong>: projetos sociais e educativos</li>
-    <li><strong>ScanAPI</strong>: testes e documentação de APIs</li>
-    <li><strong>Brazilian Utils</strong>: utilitários para dados brasileiros</li>
-  </ul>
-</article>
-</section>
-
-<section class="marrom">
-  <div class="secao dupla">
-    <h2>Quem faz a Cumbuca</h2>
+  <div class="dupla centro historia">
+    <img src="assets/img/primas.jpg" width="550" height="363" alt="Foto de infância de Camila e Maria Antônia embaixo de uma árvore no quintal." loading="lazy">
     <div class="pilha">
-      <p class="lide">A Cumbuca nasceu da colaboração entre duas primas, Camila e Maria Antônia Maia. Hoje reúne pessoas de grupos sub-representados que mantêm viva a missão de tornar a tecnologia mais diversa, acessível e colaborativa.</p>
-      <a class="btn" href="sobre.html#time">Conheça a equipe</a>
+      <h3>Foi assim com Maria Antônia</h3>
+      <p class="lide">Ela estudava muito e não encontrava uma oportunidade em TI. Camila, sua prima e mentora, usou o open source para mostrar que aquele conhecimento já tinha valor no mercado.</p>
+      <p>Daí nasceu a Cumbuca Dev. Hoje as duas ensinam juntas no curso GitHub Essentials.</p>
+      <p class="links"><a href="sobre.html">Leia a história completa</a></p>
     </div>
   </div>
-  <div class="rostos">
-    <img src="assets/img/bruna.jpg" width="400" height="400" alt="Bruna Ferreira" loading="lazy">
-    <img src="assets/img/camila.jpg" width="400" height="400" alt="Camila Maia" loading="lazy">
-    <img src="assets/img/dina.jpg" width="360" height="360" alt="Dina Nogueira" loading="lazy">
-    <img src="assets/img/lais.jpg" width="400" height="400" alt="Laís Domiciano" loading="lazy">
-    <img src="assets/img/maite.jpg" width="400" height="711" alt="Maitê Capistrano Refosco" loading="lazy">
-    <img src="assets/img/maria.jpg" width="400" height="400" alt="Maria Antônia Maia" loading="lazy">
-    <img src="assets/img/marina.jpg" width="400" height="533" alt="Marina Caponera" loading="lazy">
-    <img src="assets/img/melissa.jpg" width="400" height="711" alt="Melissa Weber Mendonça" loading="lazy">
-    <img src="assets/img/rafaela.jpg" width="400" height="400" alt="Rafaela Galembeck" loading="lazy">
+</section>
+
+<section class="secao lilas" id="comece">
+  <h2>Do primeiro commit ao projeto real</h2>
+  <ol class="passos">
+    <li>
+      <svg class="nivel" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true"><clipPath id="n1"><path d="M4 4h56a28 28 0 0 1-56 0z"/></clipPath><path d="M0 25h64v32H0z" fill="currentColor" clip-path="url(#n1)"/><path d="M4 4h56a28 28 0 0 1-56 0z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h3>Faça o GitHub Essentials</h3>
+      <p>Curso gratuito com Camila e Maria Antônia na LINUXtips. São mais de 15 horas de aula para quem está começando.</p>
+      <a class="btn" href="https://linuxtips.io/treinamento/github-essentials/">Começar o curso</a>
+    </li>
+    <li>
+      <svg class="nivel" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true"><clipPath id="n2"><path d="M4 4h56a28 28 0 0 1-56 0z"/></clipPath><path d="M0 15h64v32H0z" fill="currentColor" clip-path="url(#n2)"/><path d="M4 4h56a28 28 0 0 1-56 0z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h3>Erre à vontade no GitCaos</h3>
+      <p>Um repositório feito para praticar Git e GitHub testando e errando, com desafios em português.</p>
+      <a class="btn vazado" href="https://github.com/cumbucadev/gitcaos">Abrir o GitCaos</a>
+    </li>
+    <li>
+      <svg class="nivel" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true"><clipPath id="n3"><path d="M4 4h56a28 28 0 0 1-56 0z"/></clipPath><path d="M0 4h64v32H0z" fill="currentColor" clip-path="url(#n3)"/><path d="M4 4h56a28 28 0 0 1-56 0z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+      <h3>Contribua com um projeto</h3>
+      <p>Escolha um projeto em uso, como o Cinema em POA, e mande sua primeira contribuição. Vale código, texto ou ideia.</p>
+      <a class="btn vazado" href="open-source.html#projetos">Escolher um projeto</a>
+    </li>
+  </ol>
+  <p class="alem">Prefere ler? O livro <a href="https://git-e-github.para-humanos.cumbuca.dev/">Git e GitHub para Humanos</a> é gratuito e não exige experiência em tecnologia.</p>
+</section>
+
+<section class="secao" aria-labelledby="nucleos">
+  <h2 id="nucleos">Três núcleos, uma cumbuca</h2>
+  <div class="nucleos">
+    <article class="roxo">
+      <img src="assets/img/inclusao.png" width="640" height="640" alt="" loading="lazy">
+      <h3>Inclusão</h3>
+      <p>Mentoria com profissionais voluntários e acesso gratuito a cursos pagos, para pessoas de grupos sub-representados.</p>
+      <ul class="motivos">
+      <li><a href="inclusao.html#cursos">Cursos com acesso gratuito <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="inclusao.html#mentoria-tecnica">Mentoria técnica <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="inclusao.html#mentoria-carreira">Mentoria de carreira <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+    </ul>
+      <a class="btn" href="inclusao.html">Conheça o Núcleo Inclusão</a>
+    </article>
+    <article class="lilas">
+      <img src="assets/img/educacao.png" width="640" height="640" alt="" loading="lazy">
+      <h3>Educação</h3>
+      <p>Material em português para aprender no seu ritmo e, depois, ensinar o que aprendeu.</p>
+      <ul class="motivos">
+      <li><a href="https://git-e-github.para-humanos.cumbuca.dev/">Livro Git e GitHub para Humanos <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="https://github.com/cumbucadev/PRimeiro-fork">Treine seu PRimeiro Fork <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@CumbucaDev">Canal no YouTube <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+    </ul>
+      <a class="btn" href="educacao.html">Conheça o Núcleo Educação</a>
+    </article>
+    <article class="marrom">
+      <div>
+        <img src="assets/img/open-source.png" width="640" height="640" alt="" loading="lazy">
+        <h3>Open Source</h3>
+        <p>Projetos mantidos pela comunidade e abertos a quem quer contribuir, da primeira issue em diante.</p>
+        <a class="btn" href="open-source.html">Conheça o Núcleo Open Source</a>
+      </div>
+      <ul class="projetos">
+        <li><a href="https://github.com/scanapi/scanapi">ScanAPI</a><p>Testa e documenta APIs. Mais de 60 pessoas já contribuíram.</p></li>
+        <li><a href="https://github.com/brazilian-utils/python">Brazilian Utils em Python</a><p>Valida CPF, CNPJ e CEP. Mais de 40 pessoas já contribuíram.</p></li>
+        <li><a href="https://github.com/cumbucadev/cinemaempoa">Cinema em POA</a><p>Reúne a programação dos cinemas independentes de Porto Alegre. Mais de 20 pessoas já contribuíram.</p></li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<section class="sangra">
+<section class="secao" aria-labelledby="quem">
+  <div class="cabeca">
+    <h2 id="quem">Quem faz a Cumbuca</h2>
+    <p class="lide">O time reúne de aprendizes a quem mantém projetos open source há anos.</p>
+  </div>
+  <ul class="rostos">
+    <li><a href="sobre.html#bruna"><img src="assets/img/bruna.jpg" width="400" height="400" alt="" loading="lazy"><span>Bruna</span></a></li>
+    <li><a href="sobre.html#camila"><img src="assets/img/camila.jpg" width="400" height="400" alt="" loading="lazy"><span>Camila</span></a></li>
+    <li><a href="sobre.html#dina"><img src="assets/img/dina.jpg" width="360" height="360" alt="" loading="lazy"><span>Dina</span></a></li>
+    <li><a href="sobre.html#lais"><img src="assets/img/lais.jpg" width="400" height="400" alt="" loading="lazy"><span>Laís</span></a></li>
+    <li><a href="sobre.html#maite"><img src="assets/img/maite.jpg" width="400" height="711" alt="" loading="lazy"><span>Maitê</span></a></li>
+    <li><a href="sobre.html#maria"><img src="assets/img/maria.jpg" width="400" height="400" alt="" loading="lazy"><span>Maria Antônia</span></a></li>
+    <li><a href="sobre.html#marina"><img src="assets/img/marina.jpg" width="400" height="533" alt="" loading="lazy"><span>Marina</span></a></li>
+    <li><a href="sobre.html#melissa"><img src="assets/img/melissa.jpg" width="400" height="711" alt="" loading="lazy"><span>Melissa</span></a></li>
+    <li><a href="sobre.html#rafaela"><img src="assets/img/rafaela.jpg" width="400" height="400" alt="" loading="lazy"><span>Rafaela</span></a></li>
+  </ul>
+</section>
+
+<section class="sangra lilas">
   <img src="assets/img/palestra.jpg" width="1100" height="733" alt="Camila Maia palestrando no palco da Python Brasil 2023." loading="lazy">
   <div class="pilha">
     <h2>Para empresas</h2>
-    <p>Nossas palestras transformam carreiras e promovem a diversidade na sua empresa. Também ajudamos a atrair talentos diversos e a prepará-los para as suas vagas.</p>
-    <ul class="marcas">
-      <li><strong>Cumbuca Conecta</strong>: talentos diversos para as suas vagas</li>
-      <li><strong>Diversidade no Topo</strong>: carreira e liderança para grupos minoritários</li>
-      <li><strong>Fala, Cumbuca!</strong>: palestras de tecnologia, carreira e diversidade</li>
+    <p class="lide">Envie uma vaga e nós preparamos pessoas da comunidade para ela. Também levamos palestras e um programa de carreira para o seu time.</p>
+    <ul class="motivos">
+      <li><a href="para-empresas.html#cumbuca-conecta">Cumbuca Conecta: pessoas preparadas para a sua vaga <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="para-empresas.html#diversidade-no-topo">Diversidade no Topo: carreira e liderança <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="para-empresas.html#fala-cumbuca">Fala, Cumbuca!: palestras para equipes <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
     </ul>
-    <a class="btn" href="para-empresas.html">Veja as soluções</a>
+    <a class="btn" href="para-empresas.html#contato">Fale sobre a sua empresa</a>
   </div>
 </section>
 
-<section class="secao">
-  <h2>Nossas parcerias</h2>
+<section class="secao parceiras" aria-labelledby="parceiras">
+  <h2 id="parceiras">Quem constrói com a gente</h2>
   <div class="logos">
     <a href="https://www.designliquido.com.br/"><img src="assets/img/p-designliquido.png" width="400" height="84" alt="Design Líquido" loading="lazy"></a>
     <a href="https://linuxtips.io/"><img src="assets/img/p-linuxtips.png" width="400" height="225" alt="LINUXtips" loading="lazy"></a>
@@ -159,21 +190,26 @@
 </section>
 
 <section class="secao roxo dupla" id="contato">
-  <div>
-    <h2>Fale com a gente</h2>
-    <p class="lide" style="margin-top:28px">Quer fazer parte? Escolha o motivo e escreva para nós. Seu programa de e-mail abre com o assunto preenchido.</p>
-    <p style="margin-top:20px">Ou escreva direto para <a href="mailto:cumbucadev@gmail.com">cumbucadev@gmail.com</a>.</p>
-    <p style="margin-top:20px">A conversa também acontece na <a href="https://colabi.io/grupos/cumbuca-dev">comunidade no Colabi</a>, e as novidades saem no <a href="https://cumbuca.dev/blog/">blog</a>.</p>
+  <div class="pilha">
+    <h2>Tem lugar para você na cumbuca</h2>
+    <p class="lide">A comunidade conversa no GitHub Discussions. É o lugar para tirar dúvidas, trocar ideias e mostrar o que você fez. Para escrever lá, basta uma conta gratuita no GitHub.</p>
+    <div class="acoes"><a class="btn" href="https://github.com/cumbucadev/comunidade/discussions">Entrar na conversa</a></div>
   </div>
+  <div>
+    <h3>Prefere e-mail?</h3>
     <ul class="motivos">
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Parceria%20ou%20patroc%C3%ADnio">Apoiar com parceria ou patrocínio <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Oportunidades%20do%20N%C3%BAcleo%20Inclus%C3%A3o">Aproveitar oportunidades do Núcleo Inclusão, para pessoas de grupos sub-representados <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Quero%20ser%20pessoa%20volunt%C3%A1ria">Contribuir como pessoa voluntária <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Quero%20ser%20pessoa%20mentora">Compartilhar conhecimento como pessoa mentora <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Sugest%C3%A3o%20de%20ideia%20ou%20projeto">Sugerir ideias ou projetos <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Informa%C3%A7%C3%B5es%20sobre%20programas">Pedir informações sobre programas <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
-      <li><a href="mailto:cumbucadev@gmail.com?subject=Contato%20pelo%20site">Outro assunto <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="mailto:cumbucadev@gmail.com?subject=Quero%20ser%20pessoa%20volunt%C3%A1ria%20ou%20mentora">Quero ser pessoa voluntária ou mentora <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="mailto:cumbucadev@gmail.com?subject=Cursos%20e%20mentorias">Quero saber sobre cursos e mentorias <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
+      <li><a href="mailto:cumbucadev@gmail.com?subject=Parceria%20ou%20patroc%C3%ADnio">Quero propor uma parceria <svg viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M0 8h26M19 1l7 7-7 7"/></svg></a></li>
     </ul>
+    <p class="email">Se o e-mail não abrir, escreva para <a href="mailto:cumbucadev@gmail.com" id="email">cumbucadev@gmail.com</a>. <button class="copia" type="button" data-copiar="email" hidden>Copiar endereço</button> <span role="status"></span></p>
+  </div>
+</section>
+
+<section class="secao apoio">
+  <h2>Encha essa cumbuca</h2>
+  <p class="lide">Seu apoio mantém os projetos, os conteúdos e os programas de pé. Dá para doar qualquer valor por Pix, uma vez só.</p>
+  <a class="btn" href="apoie.html">Veja como apoiar</a>
 </section>
 </main>
 
@@ -181,7 +217,7 @@
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -192,16 +228,16 @@
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -216,5 +252,6 @@
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>

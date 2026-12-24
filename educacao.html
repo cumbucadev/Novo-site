@@ -8,6 +8,13 @@
   <meta name="theme-color" content="#8b008b">
   <meta property="og:title" content="Núcleo Educação | Cumbuca Dev">
   <meta property="og:description" content="Livro, cursos, repositórios, vídeos e blog para aprender e ensinar tecnologia com open source, em português.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,8 +35,8 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html">Para empresas</a>
       <a href="apoie.html">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
@@ -37,11 +44,11 @@
 <section class="abertura interna lilas">
   <div>
     <h1>Núcleo Educação</h1>
-    <p class="lide">O open source só faz sentido quando cria oportunidades reais para as pessoas. Tornamos o conhecimento acessível para que mais gente possa aprender, ensinar e contribuir.</p>
+    <p class="lide">Curso, livro, repositórios para praticar, vídeos e blog. Tudo em português, para você aprender no seu ritmo e ensinar o que aprendeu.</p>
     
     <div class="acoes">
-      <a class="btn" href="index.html#contato">Junte-se a nós</a>
-      <a class="btn vazado" href="apoie.html">Apoie essa ideia</a>
+      <a class="btn" href="#cursos">Ver os cursos</a>
+      <a class="btn vazado" href="index.html#contato">Participe da comunidade</a>
     </div>
   </div>
   <img src="assets/img/educacao.png" width="640" height="640" alt="Duas pessoas montando juntas um quebra-cabeça gigante, uma delas em uma escada.">
@@ -50,24 +57,25 @@
 <section class="secao roxo dupla centro">
   <div>
     <h2>Git e GitHub para Humanos</h2>
-    <p class="lide" style="margin-top:28px">Livro gratuito, 100% em português e em progresso. Ensina Git e GitHub com uma abordagem simples e cheia de analogias visuais, mesmo para quem não tem experiência em tecnologia.</p>
-    <p style="margin-top:20px">Também apresenta boas práticas da indústria e prepara você para contribuir de forma consciente e colaborativa com projetos open source.</p>
+    <p class="lide" style="margin-top:28px">Livro gratuito e em português, escrito aos poucos e à vista de todo mundo. Explica Git e GitHub com analogias visuais, mesmo para quem não tem experiência em tecnologia.</p>
+    <p style="margin-top:20px">No caminho, você aprende as boas práticas para contribuir com projetos open source.</p>
     <div class="acoes">
       <a class="btn" href="https://git-e-github.para-humanos.cumbuca.dev/">Ler o livro</a>
-      <a class="btn vazado" href="apoie.html">Financie esta ideia</a>
+      <a class="btn vazado" href="apoie.html">Ajudar a financiar</a>
     </div>
   </div>
   <img src="assets/img/livro.png" width="640" height="640" alt="Ilustração de um livro aberto." loading="lazy">
 </section>
 
-<section class="secao">
+<section class="secao" id="cursos">
   <h2>Cursos</h2>
   <div class="material">
     <img src="assets/img/gh-essentials.png" width="500" height="500" alt="" loading="lazy">
     <div>
       <h3>GitHub Essentials</h3>
-      <p class="situacao">Gratuito, em breve</p>
-      <p>Em parceria com a <a href="https://linuxtips.io/">LINUXtips</a>, para quem nunca teve contato com o GitHub. Fundamentos básicos e muita prática, para ganhar confiança na colaboração e na gestão de projetos.</p>
+      <p class="situacao">Gratuito, já disponível</p>
+      <p>Camila e Maria Antônia ensinam Git e GitHub do começo, em mais de 15 horas de aula na LINUXtips. Feito para quem já se perdeu entre commits, branches e conflitos.</p>
+      <div class="acoes"><a class="btn" href="https://linuxtips.io/treinamento/github-essentials/">Começar o curso</a></div>
     </div>
   </div>
   <div class="material">
@@ -75,21 +83,21 @@
     <div>
       <h3>Descomplicando GitHub</h3>
       <p class="situacao">Pago, em breve</p>
-      <p>Curso avançado em parceria com a <a href="https://linuxtips.io/">LINUXtips</a>, para profissionais que querem dominar o GitHub Actions, entender CI/CD a fundo e automatizar fluxos de trabalho. Ainda sem data de lançamento.</p>
+      <p>Curso avançado, também com a LINUXtips, para profissionais que querem dominar o GitHub Actions, entender CI/CD e automatizar o trabalho. Ainda sem data de lançamento.</p>
     </div>
   </div>
 </section>
 
 <section class="secao lilas">
-  <h2>Aprenda com os repositórios</h2>
+  <h2>Pratique sem medo de errar</h2>
   <dl class="linhas">
     <div>
       <dt>GitCaos</dt>
-      <dd><p>Um ambiente seguro para praticar Git e GitHub testando e errando, com exemplos, desafios e documentação em português. Aqui, errar faz parte do aprendizado.</p><p class="links"><a href="https://github.com/cumbucadev/gitcaos">Aprenda no repositório</a></p></dd>
+      <dd><p>Um ambiente seguro para praticar Git e GitHub testando e errando, com exemplos, desafios e documentação em português. Aqui, errar faz parte do aprendizado.</p><p class="links"><a href="https://github.com/cumbucadev/gitcaos">Abrir o GitCaos</a></p></dd>
     </div>
     <div>
       <dt>PRimeiro Fork</dt>
-      <dd><p>Pratique o processo de fazer seu primeiro fork e abrir um pull request a partir dele. Baseado no <a href="https://github.com/octocat/Spoon-Knife">Spoon-Knife</a>, com conteúdo em português.</p><p class="links"><a href="https://github.com/cumbucadev/PRimeiro-fork">Aprenda no repositório</a></p></dd>
+      <dd><p>Pratique o processo de fazer seu primeiro fork e abrir um pull request a partir dele. Baseado no <a href="https://github.com/octocat/Spoon-Knife">Spoon-Knife</a>, com conteúdo em português.</p><p class="links"><a href="https://github.com/cumbucadev/PRimeiro-fork">Abrir o PRimeiro Fork</a></p></dd>
     </div>
   </dl>
 </section>
@@ -160,8 +168,8 @@
   <div class="parceria">
     <h3>Torne-se uma parceira também</h3>
     <div class="pilha">
-      <p>Se você representa uma empresa ou organização, venha ser parceira da Cumbuca Dev. Juntas, podemos criar mais oportunidades e desenvolver projetos que façam a diferença para todas as pessoas.</p>
-      <a class="btn" href="para-empresas.html#contato">Entre em contato</a>
+      <p>Sua empresa ou organização pode abrir cursos, vagas e projetos para a nossa comunidade.</p>
+      <a class="btn" href="para-empresas.html#contato">Propor uma parceria</a>
     </div>
   </div>
 </section>
@@ -171,7 +179,7 @@
   <p class="lide">São pessoas voluntárias que criam conteúdos educacionais, fazem curadoria de materiais e contribuem para os projetos de ensino da Cumbuca.</p>
   <p style="margin-top:20px">Não é necessário pertencer a grupos sub-representados para participar do time. Todas as pessoas são bem-vindas.</p>
   <div class="acoes">
-      <a class="btn" href="index.html#contato">Venha fazer parte</a>
+      <a class="btn" href="index.html#contato">Quero participar</a>
     </div>
 </section>
 </main>
@@ -180,7 +188,7 @@
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -191,16 +199,16 @@
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -215,5 +223,6 @@
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>

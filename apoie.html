@@ -8,6 +8,13 @@
   <meta name="theme-color" content="#8b008b">
   <meta property="og:title" content="Apoie | Cumbuca Dev">
   <meta property="og:description" content="Apoie a Cumbuca Dev via Pix, Catarse ou GitHub Sponsors, com seu tempo ou compartilhando nosso trabalho.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,8 +35,8 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html">Para empresas</a>
       <a href="apoie.html" aria-current="page">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
@@ -37,7 +44,7 @@
 <section class="abertura interna lilas">
   <div>
     <h1>Encha essa cumbuca</h1>
-    <p class="lide">Seu apoio ajuda pessoas de grupos sub-representados a prosperar na tecnologia por meio do open source. Seja com dinheiro, tempo ou divulgação, cada ação conta.</p>
+    <p class="lide">Seu apoio mantém cursos, mentorias e projetos open source para pessoas de grupos sub-representados. Dá para ajudar com dinheiro, tempo ou divulgação.</p>
     
     <div class="acoes">
       <a class="btn" href="#financeiro">Apoiar com dinheiro</a>
@@ -87,8 +94,8 @@
           <dt>Banco</dt><dd>NU PAGAMENTOS</dd>
         </dl>
       </div>
-      <button class="btn copiar" type="button" id="copiar" hidden>Copiar chave Pix</button>
-      <span role="status" id="copiado"></span>
+      <button class="btn copiar" type="button" data-copiar="chave" hidden>Copiar chave Pix</button>
+      <span role="status"></span>
     </div>
     <div>
       <h2>Catarse</h2>
@@ -228,29 +235,13 @@
     <a href="https://github.com/ogabrielluiz"><img src="assets/img/ap-gabriel.png" width="240" height="426" alt="@ogabrielluiz" loading="lazy"></a>
   </div>
 </section>
-
-<script>
-const botao = document.getElementById('copiar');
-if (navigator.clipboard) {
-  botao.hidden = false;
-  botao.addEventListener('click', async () => {
-    const status = document.getElementById('copiado');
-    try {
-      await navigator.clipboard.writeText(document.getElementById('chave').textContent);
-      status.textContent = 'Chave copiada.';
-    } catch {
-      status.textContent = 'Não foi possível copiar. Selecione a chave acima.';
-    }
-  });
-}
-</script>
 </main>
 
 <footer>
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -261,16 +252,16 @@ if (navigator.clipboard) {
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -285,5 +276,6 @@ if (navigator.clipboard) {
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>

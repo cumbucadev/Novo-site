@@ -8,6 +8,13 @@
   <meta name="theme-color" content="#8b008b">
   <meta property="og:title" content="Núcleo Inclusão | Cumbuca Dev">
   <meta property="og:description" content="Mentorias técnicas e de carreira e acesso gratuito a cursos para pessoas de grupos sub-representados na tecnologia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://cumbuca.dev/assets/img/compartilhar.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cumbuca Dev: entre na tecnologia pelo open source">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
   <link rel="icon" href="assets/favicon/favicon-32x32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
@@ -17,7 +24,7 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="topo">
-  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt="Cumbuca Dev, página inicial"></a>
+  <a class="marca" href="index.html"><img src="assets/logo-light-transparent.svg" width="60" height="60" alt=""><span>Cumbuca Dev</span></a>
   <button class="abre-menu" popovertarget="menu" aria-label="Menu">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
   </button>
@@ -28,8 +35,8 @@
       <a href="open-source.html">Open Source</a>
       <a href="para-empresas.html">Para empresas</a>
       <a href="apoie.html">Apoie</a>
-      <a href="https://cumbuca.dev/blog/">Blog</a>
-      <a class="btn" href="index.html#contato" onclick="document.getElementById('menu').hidePopover()">Faça parte</a>
+      <a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+      <a class="btn" href="index.html#comece" onclick="document.getElementById('menu').hidePopover()">Comece de graça</a>
   </nav>
 </header>
 
@@ -37,11 +44,11 @@
 <section class="abertura interna lilas">
   <div>
     <h1>Núcleo Inclusão</h1>
-    <p class="lide">Diversidade sem acesso não é inclusão. Este núcleo abre portas, oferece oportunidades e fortalece trajetórias de pessoas de grupos sub-representados na tecnologia.</p>
+    <p class="lide">Diversidade sem acesso não é inclusão. Por isso oferecemos mentoria e acesso gratuito a cursos pagos para pessoas de grupos sub-representados na tecnologia.</p>
     
     <div class="acoes">
-      <a class="btn" href="index.html#contato">Junte-se a nós</a>
-      <a class="btn vazado" href="apoie.html">Apoie essa ideia</a>
+      <a class="btn" href="index.html#contato">Participe da comunidade</a>
+      <a class="btn vazado" href="apoie.html">Apoie com uma doação</a>
     </div>
   </div>
   <img src="assets/img/inclusao.png" width="640" height="640" alt="Mãos sobrepostas, em sinal de união.">
@@ -49,28 +56,28 @@
 
 <section class="secao">
   <h2>O que oferecemos</h2>
-  <div class="material">
+  <div class="material" id="cursos">
     <img src="assets/img/cursos.png" width="560" height="560" alt="" loading="lazy">
     <div>
       <h3>Cursos gratuitos</h3>
-      <p>Por meio de parcerias com plataformas como a LINUXtips, oferecemos acesso gratuito a cursos pagos em diversas áreas da tecnologia. São conteúdos práticos e atualizados, selecionados para quem está em transição ou ascensão de carreira.</p>
-      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Cursos%20gratuitos%20do%20N%C3%BAcleo%20Inclus%C3%A3o">Tenho interesse</a></div>
+      <p>A parceria com plataformas como a LINUXtips abre cursos pagos, de graça, para pessoas de grupos sub-representados. A seleção é pensada para quem está mudando de área ou quer crescer nela.</p>
+      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Cursos%20gratuitos%20do%20N%C3%BAcleo%20Inclus%C3%A3o">Perguntar sobre os cursos</a></div>
     </div>
   </div>
-  <div class="material">
+  <div class="material" id="mentoria-tecnica">
     <img src="assets/img/mentoria-tecnica.png" width="560" height="560" alt="" loading="lazy">
     <div>
       <h3>Mentorias técnicas</h3>
-      <p>Especialistas voluntários, com experiência nacional e internacional, orientam, revisam práticas e compartilham conhecimento. Um espaço seguro para desenvolver habilidades, ganhar confiança e se preparar para desafios reais do mercado.</p>
-      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Mentoria%20t%C3%A9cnica">Tenho interesse</a></div>
+      <p>Especialistas voluntários, com experiência no Brasil e no exterior, orientam seus estudos e revisam sua prática. É um espaço seguro para perguntar, errar e ganhar confiança.</p>
+      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Mentoria%20t%C3%A9cnica">Perguntar sobre a mentoria técnica</a></div>
     </div>
   </div>
-  <div class="material">
+  <div class="material" id="mentoria-carreira">
     <img src="assets/img/mentoria-carreira.png" width="560" height="560" alt="" loading="lazy">
     <div>
       <h3>Mentorias de carreira</h3>
-      <p>Voluntários com ampla experiência em RH e gestão de talentos ajudam a traçar caminhos profissionais, planejar transições e identificar oportunidades. Um espaço acolhedor para tirar dúvidas, receber feedback e desenvolver habilidades comportamentais e estratégicas.</p>
-      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Mentoria%20de%20carreira">Tenho interesse</a></div>
+      <p>Voluntários com experiência em RH e gestão de talentos ajudam você a traçar um caminho, planejar a transição e identificar oportunidades. Também dão feedback e tiram dúvidas.</p>
+      <div class="acoes"><a class="btn" href="mailto:cumbucadev@gmail.com?subject=Mentoria%20de%20carreira">Perguntar sobre a mentoria de carreira</a></div>
     </div>
   </div>
 </section>
@@ -114,18 +121,18 @@
   <div class="parceria">
     <h3>Torne-se uma parceira também</h3>
     <div class="pilha">
-      <p>Se você representa uma empresa ou organização, venha ser parceira da Cumbuca Dev. Juntas, podemos criar mais oportunidades e desenvolver projetos que façam a diferença para todas as pessoas.</p>
-      <a class="btn" href="para-empresas.html#contato">Entre em contato</a>
+      <p>Sua empresa ou organização pode abrir cursos, vagas e projetos para a nossa comunidade.</p>
+      <a class="btn" href="para-empresas.html#contato">Propor uma parceria</a>
     </div>
   </div>
 </section>
 
 <section class="secao lilas">
   <h2>O time do núcleo</h2>
-  <p class="lide">São pessoas voluntárias que dedicam tempo, talento e experiência para planejar mentorias, desenvolver programas e articular parcerias, transformando intenção em ação.</p>
+  <p class="lide">São pessoas voluntárias que planejam mentorias, desenvolvem programas e articulam parcerias.</p>
   <p style="margin-top:20px">Não é necessário pertencer a grupos sub-representados para participar do time. Todas as pessoas são bem-vindas.</p>
   <div class="acoes">
-      <a class="btn" href="index.html#contato">Venha fazer parte</a>
+      <a class="btn" href="index.html#contato">Quero participar</a>
     </div>
 </section>
 </main>
@@ -134,7 +141,7 @@
   <div class="rodape">
     <div>
       <img src="assets/logo-dark-transparent.svg" width="150" height="150" alt="Cumbuca Dev" loading="lazy">
-      <p>Educação open source e inclusão coletiva.</p>
+      <p>Conhecimento aberto. Impacto coletivo.</p>
     </div>
     <nav aria-label="Rodapé">
       <h2>Navegação</h2>
@@ -145,16 +152,16 @@
           <li><a href="open-source.html">Open Source</a></li>
           <li><a href="para-empresas.html">Para empresas</a></li>
           <li><a href="apoie.html">Apoie</a></li>
-          <li><a href="https://cumbuca.dev/blog/">Blog</a></li>
+          <li><a href="https://cumbuca.dev/blog/" aria-label="Blog, abre em outro site">Blog <svg class="fora" viewBox="0 0 12 12" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a></li>
       </ul>
     </nav>
     <div>
-      <h2>Fale com a gente</h2>
+      <h2>Contato</h2>
       <ul>
-        <li><a href="index.html#contato">Contato</a></li>
-        <li><a href="para-empresas.html#contato">Contato para empresas</a></li>
+        <li><a href="index.html#contato">Participe</a></li>
+        <li><a href="para-empresas.html#contato">Para empresas</a></li>
         <li><a href="mailto:cumbucadev@gmail.com">E-mail</a></li>
-        <li><a href="https://colabi.io/grupos/cumbuca-dev">Comunidade no Colabi</a></li>
+        <li><a href="https://github.com/cumbucadev/comunidade/discussions">Comunidade no GitHub</a></li>
       </ul>
     </div>
     <div>
@@ -169,5 +176,6 @@
   </div>
   <p class="creditos">© Cumbuca Dev</p>
 </footer>
+<script src="copiar.js" defer></script>
 </body>
 </html>
