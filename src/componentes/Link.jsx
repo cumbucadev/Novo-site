@@ -1,4 +1,4 @@
-import { IconExternalLink } from '@tabler/icons-react';
+import { IconExternalLink } from '../icones.js';
 
 export const ehExterno = (href) => /^https?:/.test(href);
 

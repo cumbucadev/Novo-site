@@ -1,4 +1,4 @@
-import { IconArrowRight, IconExternalLink, IconMail } from '@tabler/icons-react';
+import { IconArrowRight, IconExternalLink, IconMail } from '../icones.js';
 import { ehExterno, Link } from './Link.jsx';
 
 // itens: [{ href, texto }]

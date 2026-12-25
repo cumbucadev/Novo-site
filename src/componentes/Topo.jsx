@@ -1,4 +1,4 @@
-import { IconMenu2, IconX } from '@tabler/icons-react';
+import { IconMenu2, IconX } from '../icones.js';
 import { useState } from 'react';
 import { menu } from '../dados.js';
 import { Botao, Link } from './Link.jsx';

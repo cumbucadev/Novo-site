@@ -1,4 +1,4 @@
-import { IconBrandGithub, IconBrandInstagram, IconBrandLinkedin, IconBrandYoutube, IconMail } from '@tabler/icons-react';
+import { IconBrandGithub, IconBrandInstagram, IconBrandLinkedin, IconBrandYoutube, IconMail } from '../icones.js';
 import { COMUNIDADE, EMAIL, menu } from '../dados.js';
 import { Link } from './Link.jsx';
 

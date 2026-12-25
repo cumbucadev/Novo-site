@@ -3,7 +3,8 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createServer } from 'vite';
 
 const modelo = await readFile('dist/index.html', 'utf8');
-const vite = await createServer({ server: { middlewareMode: true }, appType: 'custom', optimizeDeps: { noDiscovery: true } });
+// Cache próprio: o padrão é o do npm run dev, que este script apagaria.
+const vite = await createServer({ cacheDir: 'node_modules/.vite-prerender', server: { middlewareMode: true }, appType: 'custom', optimizeDeps: { noDiscovery: true } });
 const { paginas, renderizar } = await vite.ssrLoadModule('/src/servidor.jsx');
 
 const escapar = (texto) => texto.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');

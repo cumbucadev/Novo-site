@@ -1,4 +1,4 @@
-import { IconCheck, IconCopy } from '@tabler/icons-react';
+import { IconCheck, IconCopy } from '../icones.js';
 import { useEffect, useState } from 'react';
 
 const avisos = { ok: 'Copiado.', erro: 'Não foi possível copiar. Selecione o texto e copie.' };

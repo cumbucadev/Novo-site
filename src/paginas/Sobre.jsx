@@ -1,4 +1,4 @@
-import { IconBrandGithub, IconBrandLinkedin, IconWorld } from '@tabler/icons-react';
+import { IconBrandGithub, IconBrandLinkedin, IconWorld } from '../icones.js';
 import { Botao, Link } from '../componentes/Link.jsx';
 import { Regra, Regras } from '../componentes/Regras.jsx';
 import { Abertura, Secao } from '../componentes/Secao.jsx';
